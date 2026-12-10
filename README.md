@@ -42,8 +42,12 @@ any machine on the network, and give the card its address.
 
 [![Open the Bitstrom card in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=yybd&repository=bitstrom-card&category=plugin)
 
-1. In HACS, search for **Bitstrom card** and open it (or use the button above).
-2. Press **Download**, then reload the browser.
+The card is not in HACS's default list, so a search in HACS does not find it.
+Add it as a custom repository:
+
+1. Press the button above. Or, in HACS: **⋮ → Custom repositories**, paste
+   `https://github.com/yybd/bitstrom-card`, and choose the type **Dashboard**.
+2. Open **Bitstrom card**, press **Download**, then reload the browser.
 3. Edit a dashboard → **Add card** → **Bitstrom**.
 
 ### Manual
